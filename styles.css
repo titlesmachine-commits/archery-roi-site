@@ -194,5 +194,5 @@ footer.site p { margin: 6px 0; }
   .shots { grid-template-columns: 1fr 1fr 1fr; }
 }
 @media (min-width: 980px) {
-  .plans { grid-template-columns: 1fr 1fr 1fr 1fr; }
+  .plans { grid-template-columns: 1fr 1fr; }
 }
